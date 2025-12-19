@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔊 우리 반 소음 신호등</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="blackboard">
+        <header>
+            <h1>🔊 우리 반 소음 신호등</h1>
+            <p>목소리를 조금만 낮춰주세요</p>
+        </header>
+
+        <main>
+            <div class="traffic-light-container">
+                <div class="traffic-light">
+                    <div id="red" class="light red"></div>
+                    <div id="yellow" class="light yellow"></div>
+                    <div id="green" class="light green active"></div>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="chalk-btn">🎤 마이크 켜기</button>
+
+                <div class="slider-group">
+                    <label for="sensitivity">소리 민감도 설정</label>
+                    <input type="range" id="sensitivity" min="1" max="100" value="50">
+                    <div class="labels">
+                        <span>둔감함</span>
+                        <span>예민함</span>
+                    </div>
+                </div>
+
+                <div class="status-display">
+                    현재 소음 레벨: <span id="volLevel">0</span>%
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
